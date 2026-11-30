@@ -2499,7 +2499,9 @@ export const enUS = {
     },
     memoSort: {
       updatedDesc: "Recently updated",
+      updatedAsc: "Oldest updated",
       createdDesc: "Created time",
+      createdAsc: "Oldest created",
       titleAsc: "Title A-Z",
       titleDesc: "Title Z-A",
     },
@@ -3853,6 +3855,7 @@ export const enUS = {
     descriptionPlaceholder: "Briefly describe when and how to use this template",
     noteTitle: "Default note title",
     noteTitlePlaceholder: "e.g., [Weekly] Untitled Note (leave blank to use template name)",
+    titleVariablesHint: "Supports variables: {{date}}, {{date:YYYY/MM/DD}}, {{time}}, {{weekday}}, {{title}}, {{周次}}",
     tags: "Preset tags",
     tagsPlaceholder: "e.g., work, summary (comma separated)",
     content: "Template Markdown content",

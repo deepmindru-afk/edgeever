@@ -2507,7 +2507,9 @@ export const pl = {
     },
     memoSort: {
       updatedDesc: "Ostatnio zaktualizowane",
+      updatedAsc: "Najdawniej zaktualizowane",
       createdDesc: "Data utworzenia",
+      createdAsc: "Najstarsze utworzone",
       titleAsc: "Tytuł A–Z",
       titleDesc: "Tytuł Z–A",
     },
@@ -3860,6 +3862,7 @@ export const pl = {
     descriptionPlaceholder: "Krótko opisz, kiedy i jak używać tego szablonu",
     noteTitle: "Domyślny tytuł notatki",
     noteTitlePlaceholder: "np. [Tydzień] Notatka bez tytułu (zostaw puste, aby użyć nazwy szablonu)",
+    titleVariablesHint: "Obsługiwane zmienne: {{date}}, {{date:YYYY/MM/DD}}, {{time}}, {{weekday}}, {{title}}, {{周次}}",
     tags: "Domyślne tagi",
     tagsPlaceholder: "np. praca, podsumowanie (rozdzielone przecinkami)",
     content: "Treść szablonu w Markdown",

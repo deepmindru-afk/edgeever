@@ -2507,7 +2507,9 @@ export const ja = {
     },
     memoSort: {
       updatedDesc: "最近の更新",
+      updatedAsc: "更新が古い順",
       createdDesc: "作成日時",
+      createdAsc: "作成が古い順",
       titleAsc: "タイトル A-Z",
       titleDesc: "タイトル Z-A",
     },
@@ -3860,6 +3862,7 @@ export const ja = {
     descriptionPlaceholder: "このテンプレートをいつ、どのように使うかを短く書いてください",
     noteTitle: "デフォルトのノートタイトル",
     noteTitlePlaceholder: "例：[週次] 無題のノート（空欄ならテンプレート名を使います）",
+    titleVariablesHint: "対応変数: {{date}}、{{date:YYYY/MM/DD}}、{{time}}、{{weekday}}、{{title}}、{{周次}}",
     tags: "プリセットタグ",
     tagsPlaceholder: "例：仕事, まとめ（カンマ区切り）",
     content: "テンプレートの Markdown 本文",

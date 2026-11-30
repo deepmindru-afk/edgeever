@@ -2518,7 +2518,9 @@ export const ru = {
     },
     memoSort: {
       updatedDesc: "Недавно обновлённые",
+      updatedAsc: "Давно обновлённые",
       createdDesc: "По дате создания",
+      createdAsc: "Сначала старые",
       titleAsc: "По названию А–Я",
       titleDesc: "Название Я–А",
     },
@@ -3871,6 +3873,7 @@ export const ru = {
     descriptionPlaceholder: "Кратко опишите, когда и как использовать этот шаблон",
     noteTitle: "Заголовок заметки по умолчанию",
     noteTitlePlaceholder: "напр., [Еженедельно] Без названия (оставьте пустым, чтобы использовать название шаблона)",
+    titleVariablesHint: "Поддерживаемые переменные: {{date}}, {{date:YYYY/MM/DD}}, {{time}}, {{weekday}}, {{title}}, {{周次}}",
     tags: "Предустановленные теги",
     tagsPlaceholder: "напр., работа, резюме (через запятую)",
     content: "Markdown-содержимое шаблона",

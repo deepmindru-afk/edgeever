@@ -3127,6 +3127,7 @@ const RichEditorPane = ({
   }, [getMobilePlainTextValue, persistCurrentDraft, tagsText, title]);
 
   const saveMutation = useMutation({
+    networkMode: "always",
     mutationFn: async () => {
       const currentMemo = memoRef.current;
       if (useMarkdownSourceEditor && analyzeMarkdownModeContent(
@@ -5009,8 +5010,8 @@ const RichEditorPane = ({
       {showDocumentOutline ? (
         <div
           ref={setCollapsedOutlineAnchor}
-          className="pointer-events-none absolute top-6 z-10 h-8 w-8"
-          style={{ right: editorScrollbarGutter }}
+          className="pointer-events-none absolute bottom-20 top-6 z-20 flex flex-col items-end"
+          style={{ right: editorScrollbarGutter + 12 }}
           data-editor-outline-anchor="collapsed"
         />
       ) : null}

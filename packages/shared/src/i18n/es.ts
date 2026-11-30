@@ -2704,7 +2704,9 @@ export const es = {
     },
     "memoSort": {
       "updatedDesc": "Actualizadas recientemente",
+      "updatedAsc": "Actualizadas más antiguas",
       "createdDesc": "Fecha de creación",
+      "createdAsc": "Más antiguas primero",
       "titleAsc": "Título A-Z",
       "titleDesc": "Título Z-A"
     },
@@ -4061,6 +4063,7 @@ export const es = {
     "descriptionPlaceholder": "Describe brevemente cuándo y cómo usar esta plantilla",
     "noteTitle": "Título predeterminado de la nota",
     "noteTitlePlaceholder": "p. ej., [Semanal] Nota sin título (dejar en blanco para usar el nombre de la plantilla)",
+    "titleVariablesHint": "Variables compatibles: {{date}}, {{date:YYYY/MM/DD}}, {{time}}, {{weekday}}, {{title}}, {{周次}}",
     "tags": "Etiquetas predefinidas",
     "tagsPlaceholder": "p. ej., trabajo, resumen (separadas por comas)",
     "content": "Contenido Markdown de la plantilla",
